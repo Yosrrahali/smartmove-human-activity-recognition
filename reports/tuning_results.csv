@@ -1,0 +1,6 @@
+Modèle,F1_macro_tuned,F1_std_tuned,Best_params,Fit_time_s
+LogReg,0.9339,0.0427,{'C': 0.1},18.4
+SVM linéaire,0.9311,0.0432,"{'C': 0.1, 'kernel': 'linear'}",16.4
+SVM RBF,0.9307,0.0415,"{'C': 21.368329072358772, 'gamma': 0.0004335281794951569, 'kernel': 'rbf'}",979.2
+Random Forest,0.9224,0.0416,"{'max_depth': 20, 'min_samples_leaf': 4, 'n_estimators': 100}",172.6
+KNN,0.8729,0.0328,"{'n_neighbors': 21, 'weights': 'distance'}",25.6

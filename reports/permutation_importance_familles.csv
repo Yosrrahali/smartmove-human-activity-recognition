@@ -1,0 +1,5 @@
+capteur,importance_totale,nb_features,part_%
+Gyroscope,0.1582,104,47.2
+Accélération du corps (accéléromètre),0.1162,110,34.7
+Gravité (accéléromètre),0.0553,30,16.5
+Angles entre vecteurs,0.0055,5,1.6
